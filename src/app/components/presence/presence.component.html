@@ -1,0 +1,166 @@
+<section class="presence" id="presence">
+  <div class="presence-overlay"></div>
+
+  <div class="presence-container">
+    <!-- Left Content -->
+    <div class="presence-left">
+      <div class="presence-header">
+        <h2 class="presence-title">Pan-African Presence</h2>
+        <p class="presence-subtitle">Delivering enterprise solutions across the continent</p>
+      </div>
+
+      <div class="presence-cards">
+        <!-- Card 1 -->
+        <div class="case-card">
+          <div class="case-card-img">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=500&q=80"
+                 alt="Finance System Dashboard" loading="lazy"/>
+          </div>
+          <div class="case-card-body">
+            <h4>Digitizing Finance Systems</h4>
+            <p>70% faster reporting cycles</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="case-card">
+          <div class="case-card-img">
+            <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=500&q=80"
+                 alt="Enterprise AI Integration" loading="lazy"/>
+          </div>
+          <div class="case-card-body">
+            <h4>Enterprise AI Integration</h4>
+            <p>Infusing automation for enterprises</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom partner logos -->
+      <div class="presence-partners">
+        <div class="pres-logo">
+          <svg width="100" height="20" viewBox="0 0 100 20" xmlns="http://www.w3.org/2000/svg">
+            <rect x="0" y="0" width="8.5" height="8.5" fill="#F25022" opacity="0.85"/>
+            <rect x="9.7" y="0" width="8.5" height="8.5" fill="#7FBA00" opacity="0.85"/>
+            <rect x="0" y="9.7" width="8.5" height="8.5" fill="#00A4EF" opacity="0.85"/>
+            <rect x="9.7" y="9.7" width="8.5" height="8.5" fill="#FFB900" opacity="0.85"/>
+            <text x="23" y="13.5" font-family="'Open Sans', sans-serif" font-size="11"
+                  fill="rgba(255,255,255,0.75)" font-weight="600">Microsoft</text>
+          </svg>
+        </div>
+        <div class="pres-logo">
+          <svg width="55" height="20" viewBox="0 0 55 20" xmlns="http://www.w3.org/2000/svg">
+            <polygon points="9,2 17,18 1,18" fill="none" stroke="rgba(255,255,255,0.65)" stroke-width="1.5"/>
+            <text x="22" y="13.5" font-family="'Montserrat', sans-serif" font-size="11"
+                  fill="rgba(255,255,255,0.75)" font-weight="700">GTG</text>
+          </svg>
+        </div>
+        <div class="pres-logo">
+          <svg width="55" height="20" viewBox="0 0 55 20" xmlns="http://www.w3.org/2000/svg">
+            <text x="2" y="13.5" font-family="'Montserrat', sans-serif" font-size="11.5"
+                  fill="rgba(255,255,255,0.7)" font-weight="700" letter-spacing="0.5">&#x3C;SAM&#x3E;</text>
+          </svg>
+        </div>
+        <div class="pres-logo">
+          <svg width="55" height="20" viewBox="0 0 55 20" xmlns="http://www.w3.org/2000/svg">
+            <text x="2" y="13.5" font-family="'Montserrat', sans-serif" font-size="11"
+                  fill="rgba(255,255,255,0.65)" font-weight="600" font-style="italic">purity</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Africa Map -->
+    <div class="presence-map">
+      <svg viewBox="0 0 500 560" xmlns="http://www.w3.org/2000/svg" class="africa-svg">
+        <defs>
+          <filter id="mapGlow">
+            <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+            <feMerge>
+              <feMergeNode in="coloredBlur"/>
+              <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+          </filter>
+          <linearGradient id="africaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" style="stop-color:rgba(74,115,217,0.3)"/>
+            <stop offset="100%" style="stop-color:rgba(27,79,196,0.15)"/>
+          </linearGradient>
+        </defs>
+
+        <!-- Africa continent outline — geographically accurate shape -->
+        <polygon
+          points="107,22 156,18 204,18 263,52 313,58 368,65 395,130 435,200 490,208 448,262 414,290 408,320 378,408 325,505 258,520 220,485 216,408 215,320 215,248 188,225 168,208 140,218 112,218 56,205 25,148 28,106 90,60 107,22"
+          fill="url(#africaGrad)"
+          stroke="rgba(100,160,255,0.55)"
+          stroke-width="2"
+          filter="url(#mapGlow)"
+        />
+
+        <!-- Decorative internal lines -->
+        <path d="M200,80 L220,140 M280,55 L295,115 M360,100 L350,165"
+              stroke="rgba(100,160,255,0.15)" stroke-width="1" fill="none"/>
+
+        <!-- Location pins -->
+        <!-- Nigeria -->
+        <g transform="translate(195, 200)" class="map-pin">
+          <circle r="10" fill="rgba(245,166,35,0.25)"/>
+          <circle r="6" fill="#F5A623"/>
+          <circle r="3" fill="white"/>
+          <line x1="0" y1="6" x2="0" y2="16" stroke="#F5A623" stroke-width="2"/>
+          <circle cx="0" cy="18" r="2" fill="#F5A623" opacity="0.5"/>
+        </g>
+
+        <!-- Ghana -->
+        <g transform="translate(118, 208)" class="map-pin">
+          <circle r="7" fill="rgba(245,166,35,0.2)"/>
+          <circle r="4.5" fill="#F5A623" opacity="0.9"/>
+          <circle r="2.2" fill="white"/>
+          <line x1="0" y1="4.5" x2="0" y2="12" stroke="#F5A623" stroke-width="1.8"/>
+          <circle cx="0" cy="14" r="1.8" fill="#F5A623" opacity="0.4"/>
+        </g>
+
+        <!-- Kenya -->
+        <g transform="translate(385, 285)" class="map-pin">
+          <circle r="10" fill="rgba(245,166,35,0.25)"/>
+          <circle r="6" fill="#F5A623"/>
+          <circle r="3" fill="white"/>
+          <line x1="0" y1="6" x2="0" y2="16" stroke="#F5A623" stroke-width="2"/>
+          <circle cx="0" cy="18" r="2" fill="#F5A623" opacity="0.5"/>
+        </g>
+
+        <!-- Tanzania -->
+        <g transform="translate(365, 335)" class="map-pin">
+          <circle r="7" fill="rgba(245,166,35,0.2)"/>
+          <circle r="4.5" fill="#F5A623" opacity="0.85"/>
+          <circle r="2.2" fill="white"/>
+          <line x1="0" y1="4.5" x2="0" y2="12" stroke="#F5A623" stroke-width="1.8"/>
+          <circle cx="0" cy="14" r="1.8" fill="#F5A623" opacity="0.4"/>
+        </g>
+
+        <!-- South Africa -->
+        <g transform="translate(265, 490)" class="map-pin">
+          <circle r="10" fill="rgba(245,166,35,0.25)"/>
+          <circle r="6" fill="#F5A623"/>
+          <circle r="3" fill="white"/>
+          <line x1="0" y1="6" x2="0" y2="16" stroke="#F5A623" stroke-width="2"/>
+          <circle cx="0" cy="18" r="2" fill="#F5A623" opacity="0.5"/>
+        </g>
+
+        <!-- Ethiopia -->
+        <g transform="translate(395, 195)" class="map-pin">
+          <circle r="7" fill="rgba(245,166,35,0.2)"/>
+          <circle r="4.5" fill="#F5A623" opacity="0.85"/>
+          <circle r="2.2" fill="white"/>
+          <line x1="0" y1="4.5" x2="0" y2="12" stroke="#F5A623" stroke-width="1.8"/>
+          <circle cx="0" cy="14" r="1.8" fill="#F5A623" opacity="0.4"/>
+        </g>
+
+        <!-- Network lines -->
+        <line x1="195" y1="200" x2="385" y2="285" stroke="rgba(245,166,35,0.14)" stroke-width="1.2" stroke-dasharray="4,4"/>
+        <line x1="385" y1="285" x2="365" y2="335" stroke="rgba(245,166,35,0.14)" stroke-width="1.2" stroke-dasharray="4,4"/>
+        <line x1="365" y1="335" x2="265" y2="490" stroke="rgba(245,166,35,0.14)" stroke-width="1.2" stroke-dasharray="4,4"/>
+        <line x1="118" y1="208" x2="195" y2="200" stroke="rgba(245,166,35,0.14)" stroke-width="1.2" stroke-dasharray="4,4"/>
+        <line x1="395" y1="195" x2="385" y2="285" stroke="rgba(245,166,35,0.14)" stroke-width="1.2" stroke-dasharray="4,4"/>
+      </svg>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,67 @@
+<section class="transformation" id="insights">
+  <div class="transformation-container">
+
+    <!-- Top row: text left + map right -->
+    <div class="transformation-top">
+      <div class="transformation-text">
+        <h2 class="transformation-title">Transformation in Action</h2>
+        <p class="transformation-desc">
+          From finance digitization to intelligent automation, we enable measurable
+          enterprise outcomes across Africa.
+        </p>
+      </div>
+
+      <div class="transformation-map">
+        <svg viewBox="0 0 500 560" xmlns="http://www.w3.org/2000/svg" class="africa-mini">
+          <defs>
+            <linearGradient id="tGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" style="stop-color:rgba(27,79,196,0.18)"/>
+              <stop offset="100%" style="stop-color:rgba(74,115,217,0.08)"/>
+            </linearGradient>
+          </defs>
+          <polygon
+            points="107,22 156,18 204,18 263,52 313,58 368,65 395,130 435,200 490,208 448,262 414,290 408,320 378,408 325,505 258,520 220,485 216,408 215,320 215,248 188,225 168,208 140,218 112,218 56,205 25,148 28,106 90,60 107,22"
+            fill="url(#tGrad)"
+            stroke="rgba(27,79,196,0.3)"
+            stroke-width="2"
+          />
+          <!-- Pins -->
+          <circle cx="195" cy="200" r="5.5" fill="#1B4FC4" opacity="0.7"/>
+          <circle cx="118" cy="208" r="4.5" fill="#1B4FC4" opacity="0.6"/>
+          <circle cx="385" cy="285" r="5.5" fill="#1B4FC4" opacity="0.7"/>
+          <circle cx="365" cy="335" r="4.5" fill="#1B4FC4" opacity="0.6"/>
+          <circle cx="265" cy="490" r="5.5" fill="#1B4FC4" opacity="0.7"/>
+          <circle cx="395" cy="195" r="4.5" fill="#1B4FC4" opacity="0.6"/>
+          <!-- Network lines -->
+          <line x1="195" y1="200" x2="385" y2="285" stroke="rgba(27,79,196,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+          <line x1="385" y1="285" x2="365" y2="335" stroke="rgba(27,79,196,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+          <line x1="365" y1="335" x2="265" y2="490" stroke="rgba(27,79,196,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+          <line x1="395" y1="195" x2="385" y2="285" stroke="rgba(27,79,196,0.22)" stroke-width="1" stroke-dasharray="3,3"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- Case study cards -->
+    <div class="cases-grid">
+      @for (item of cases; track item.title) {
+        <article class="case-article">
+          <div class="case-img-wrap">
+            <img [src]="item.image" [alt]="item.alt" loading="lazy"/>
+          </div>
+          <div class="case-content">
+            <h3 class="case-title">{{ item.title }}</h3>
+            <p class="case-sub">{{ item.subtitle }}</p>
+            <a href="#" class="read-more">
+              Read More
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+                   stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </article>
+      }
+    </div>
+
+  </div>
+</section>

@@ -1,0 +1,146 @@
+.transformation {
+  background: #F8F9FC;
+  padding: 5.5rem 2rem;
+}
+
+.transformation-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3.5rem;
+}
+
+/* Top: text + map */
+.transformation-top {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 3rem;
+  align-items: center;
+}
+
+.transformation-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+  font-weight: 800;
+  color: #1A1A2E;
+  margin-bottom: 1rem;
+}
+
+.transformation-desc {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.95rem;
+  color: #5A6380;
+  line-height: 1.7;
+  max-width: 460px;
+}
+
+.transformation-map {
+  flex-shrink: 0;
+}
+
+.africa-mini {
+  width: 200px;
+  height: auto;
+  opacity: 0.8;
+}
+
+/* Case study cards */
+.cases-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.case-article {
+  background: #ffffff;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #E8EDF5;
+  transition: box-shadow 0.25s, transform 0.25s;
+}
+
+.case-article:hover {
+  box-shadow: 0 8px 28px rgba(27, 79, 196, 0.1);
+  transform: translateY(-3px);
+}
+
+.case-img-wrap {
+  width: 100%;
+  height: 175px;
+  overflow: hidden;
+}
+
+.case-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.case-article:hover .case-img-wrap img {
+  transform: scale(1.04);
+}
+
+.case-content {
+  padding: 1.25rem 1.25rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.case-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1A1A2E;
+  line-height: 1.35;
+}
+
+.case-sub {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.8rem;
+  color: #6B7A99;
+  line-height: 1.5;
+}
+
+.read-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #1B4FC4;
+  margin-top: 0.5rem;
+  transition: gap 0.2s, color 0.2s;
+}
+
+.read-more:hover {
+  gap: 0.65rem;
+  color: #0D3499;
+}
+
+@media (max-width: 900px) {
+  .transformation-top {
+    grid-template-columns: 1fr;
+  }
+
+  .transformation-map {
+    display: none;
+  }
+
+  .cases-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .transformation {
+    padding: 4rem 1.25rem;
+  }
+
+  .cases-grid {
+    grid-template-columns: 1fr;
+  }
+}
