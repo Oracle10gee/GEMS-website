@@ -1,0 +1,51 @@
+<nav class="navbar">
+  <div class="navbar-container">
+    <!-- Logo -->
+    <div class="navbar-logo">
+      <a href="/">
+        <div class="logo-wrapper">
+          <svg width="115" height="44" viewBox="0 0 115 44" xmlns="http://www.w3.org/2000/svg">
+            <ellipse cx="57.5" cy="22" rx="55" ry="20" fill="#1B4FC4"/>
+            <!-- Globe arc lines -->
+            <path d="M 14 22 Q 30 11 46 22 Q 62 33 78 22 Q 94 11 104 22"
+                  fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1.3"/>
+            <path d="M 12 26 Q 35 37 57.5 26 Q 80 15 104 26"
+                  fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <text x="57.5" y="26.5" font-family="Montserrat, sans-serif" font-weight="800"
+                  font-size="15" fill="white" text-anchor="middle" letter-spacing="3.5">GEMS</text>
+          </svg>
+          <span class="consulting-label">CONSULTING</span>
+        </div>
+      </a>
+    </div>
+
+    <!-- Nav Links -->
+    <ul class="navbar-links" [class.open]="isMenuOpen">
+      <li><a href="#capabilities">Capabilities</a></li>
+      <li><a href="#industries">Industries</a></li>
+      <li><a href="#insights">Insights</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ul>
+
+    <!-- Right Actions -->
+    <div class="navbar-actions">
+      <button class="search-btn" aria-label="Search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+             stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+      </button>
+      <button class="contact-btn">
+        Contact us
+        <span class="btn-x">&#215;</span>
+      </button>
+      <button class="hamburger" (click)="toggleMenu()" aria-label="Toggle menu">
+        <span [class.open]="isMenuOpen"></span>
+        <span [class.open]="isMenuOpen"></span>
+        <span [class.open]="isMenuOpen"></span>
+      </button>
+    </div>
+  </div>
+</nav>
